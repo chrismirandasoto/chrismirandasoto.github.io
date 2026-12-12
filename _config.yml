@@ -13,7 +13,7 @@ title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
 name                     : Christopher Miranda Soto
 description              : Christopher Miranda Soto - Projects and CV 
-baseurl                  : "/portfolio-chrismirandasoto/" # Set this to your repo name 
+baseurl                  : "" # empty for a username.github.io site 
 
 # Theme and Style
 theme: jekyll-theme-minimal
